@@ -1,5 +1,5 @@
 {
-  "name": "haschain",
+  "name": "evm-blockchain",
   "module": "index.ts",
   "type": "module",
   "private": true,
